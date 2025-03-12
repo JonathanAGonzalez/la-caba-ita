@@ -1,0 +1,18 @@
+.brand-white {
+  background: var(--brand-white);
+}
+
+.bg\-brand-white {
+  background: var(--brand-white);
+}
+
+.bg\-brand-brown {
+  background: var(--brand-brown-light);
+}
+
+.hover\:brand-brown-light {
+  transition: color 0.3s;
+  &:hover {
+    color: var(--brand-brown-light);
+  }
+}

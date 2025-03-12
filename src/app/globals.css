@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+
+@import './styles/_variables.css';
+@import './styles/_brand.css';
+
+* {
+  font-family: 'Nunito', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.active-link {
+  color: var(--brand-brown-light);
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: 'Dancing Script';
+  src: local('Dancing Script'),
+    url('./modules/assets/fonts/font-dancing/DancingScript-Regular.ttf')
+      format('truetype');
+}
+
+.brand-title {
+  color: var(--brand-brown-light);
+}
+
+@aply brand-hover-brown-light {
+  color: var(--brand-brown-light);
+  transition: color 0.3s;
+}
+
+.dancing-script-font {
+  font-family: 'Dancing Script', cursive;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
