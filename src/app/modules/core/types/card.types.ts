@@ -14,5 +14,5 @@ export interface ReviewCardProps {
   reviewerImage: string;
 }
 
-export interface Review extends ReviewCardProps {}
+export type Review = ReviewCardProps;
 

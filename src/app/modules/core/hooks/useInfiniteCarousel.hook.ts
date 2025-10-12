@@ -3,7 +3,7 @@
 import { useEffect, type RefObject } from 'react';
 
 export const useInfiniteCarousel = (
-  containerRef: RefObject<HTMLDivElement>,
+  containerRef: RefObject<HTMLDivElement | null>,
   itemsCount: number,
   speed: number
 ) => {
