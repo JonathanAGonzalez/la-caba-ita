@@ -1,0 +1,2 @@
+export { InfiniteCarousel } from './InfiniteCarousel';
+

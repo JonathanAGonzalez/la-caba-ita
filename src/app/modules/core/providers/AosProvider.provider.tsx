@@ -1,13 +1,17 @@
 'use client';
 import AOS from 'aos';
 import { useEffect } from 'react';
-import { Children } from '../types/children.type';
+import { type ChildrenProps } from '../types/common.types';
 import 'aos/dist/aos.css';
 
-export const AosProvider = ({ children }: Children) => {
+export const AosProvider = ({ children }: ChildrenProps) => {
   useEffect(() => {
-    AOS.init();
+    AOS.init({
+      duration: 800,
+      once: true,
+      easing: 'ease-in-out',
+    });
   }, []);
 
-  return children;
+  return <>{children}</>;
 };

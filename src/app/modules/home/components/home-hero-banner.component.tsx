@@ -1,9 +1,7 @@
 'use client';
 import Image from 'next/image';
 import elFantasioImage from '../../assets/images/chalet/home-out.jpg';
-import { CoreButton } from '@/app/modules/core/components/core-button.components';
-import { CoreBookingForm } from '@/app/modules/core/components/core-booking-form.component';
-import { generateWhatsAppURL } from '../../core/utils/cta/generateWhatsAppURL.util';
+import { Button, BookingForm, generateWhatsAppURL } from '@/app/modules/core';
 import { dataMock } from '@/app/data/brand.data';
 
 export const HomeHeroBanner = () => {
@@ -32,14 +30,7 @@ export const HomeHeroBanner = () => {
         </h2> */}
         <p className='text-gray-600'>{dataMock.heroBanner.description}</p>
         <div className='w-[200px] flex space-x-4'>
-          <CoreButton onPress={onPressCTA}>Reservar ahora</CoreButton>
-
-          {/* <button className='flex items-center space-x-2 text-[#008C76] font-medium'>
-            <span className='w-10 h-10 flex items-center justify-center bg-[#008C76] text-white rounded-full'>
-              ▶
-            </span>
-            <span>Take a tour</span>
-          </button> */}
+          <Button onPress={onPressCTA}>Reservar ahora</Button>
         </div>
       </article>
 
@@ -59,7 +50,7 @@ export const HomeHeroBanner = () => {
       </div>
 
       <div className='absolute w-full bottom-6 left-0' data-aos='fade-up'>
-        <CoreBookingForm />
+        <BookingForm />
       </div>
     </section>
   );

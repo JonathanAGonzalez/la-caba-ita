@@ -1,11 +1,9 @@
 import type { Metadata } from 'next';
 import { Dancing_Script, Nunito_Sans } from 'next/font/google';
-import { CoreHeader } from '@/app/modules/core/components/core-header.component';
+import { Header, Footer, AosProvider } from '@/app/modules/core';
 
 import './globals.css';
-import { CoreFooter } from './modules/core/components/core-footer.component';
 import { pathname } from './routes';
-import { AosProvider } from './modules/core/providers/AosProvider.provider';
 import { dataMock } from './data/brand.data';
 
 const dancingScript = Dancing_Script({
@@ -35,9 +33,9 @@ export default function RootLayout({
         className={`${nunitoSans.variable} ${dancingScript.variable} antialiased brand-white `}
       >
         <AosProvider>
-          <CoreHeader />
+          <Header />
           {children}
-          <CoreFooter />
+          <Footer />
         </AosProvider>
       </body>
     </html>

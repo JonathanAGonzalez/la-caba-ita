@@ -2,7 +2,7 @@ import { FaSwimmingPool, FaWifi, FaTv } from 'react-icons/fa';
 import { GiBarbecue } from 'react-icons/gi';
 import { TbCarGarage } from 'react-icons/tb';
 import { IoBedOutline } from 'react-icons/io5';
-import { CoreCardService } from '../../core/components/core-card-service.component';
+import { ServiceCard } from '@/app/modules/core';
 import { pathname } from '@/app/routes';
 import { dataMock } from '@/app/data/brand.data';
 
@@ -28,12 +28,12 @@ export const HomeServices = () => {
         className='md:flex md:flex-wrap gap-2 md:gap-12 mt-6 grid grid-cols-2 justify-center'
         data-aos='fade-up'
       >
-        <CoreCardService delayAos='100' Icon={FaSwimmingPool} text='Pileta' />
-        <CoreCardService delayAos='200' Icon={FaWifi} text='Wifi' />
-        <CoreCardService delayAos='300' Icon={GiBarbecue} text='Parrilla' />
-        <CoreCardService delayAos='400' Icon={TbCarGarage} text='Cochera' />
-        <CoreCardService delayAos='500' Icon={IoBedOutline} text='Cuartos' />
-        <CoreCardService delayAos='600' Icon={FaTv} text='Televisor' />
+        <ServiceCard delayAos='100' Icon={FaSwimmingPool} text='Pileta' />
+        <ServiceCard delayAos='200' Icon={FaWifi} text='Wifi' />
+        <ServiceCard delayAos='300' Icon={GiBarbecue} text='Parrilla' />
+        <ServiceCard delayAos='400' Icon={TbCarGarage} text='Cochera' />
+        <ServiceCard delayAos='500' Icon={IoBedOutline} text='Cuartos' />
+        <ServiceCard delayAos='600' Icon={FaTv} text='Televisor' />
       </article>
     </section>
   );
